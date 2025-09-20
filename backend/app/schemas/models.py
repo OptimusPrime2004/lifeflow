@@ -42,11 +42,13 @@ class RecipientProfile(BaseModel):
     blood_group: BloodGroup
     location_hospital_id: str
     
-    # --- NEW FIELDS ---
-    medical_status: int = Field(..., ge=1, le=10) # Scale of 1 to 10
-    pra_score: int = Field(..., ge=0, le=100) # Percentage 0-100
+    medical_status: int = Field(..., ge=1, le=10)
+    pra_score: int = Field(..., ge=0, le=100)
     time_on_list_days: int = Field(..., ge=0)
-    # ------------------
+    
+    # --- ADD THIS LINE ---
+    urgency_score: int
+    # ---------------------
     
     waitlist_since: datetime
     age: int
