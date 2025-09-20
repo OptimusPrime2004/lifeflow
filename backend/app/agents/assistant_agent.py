@@ -11,7 +11,7 @@ def query_assistant(question):
         return "Error: Gemini API key is not configured."
 
     genai.configure(api_key=api_key)
-    model = genai.GenerativeModel('gemini-pro')
+    model = genai.GenerativeModel('gemini-1.5-flash')
 
     # --- Create a "context" with our database data ---
     # In a real app with large data, you would generate a SQL query here.
