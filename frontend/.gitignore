@@ -1,5 +1,3 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
 # dependencies
 /node_modules
 /.pnp
@@ -8,7 +6,7 @@
 # testing
 /coverage
 
-# production
+# production build
 /build
 
 # misc
@@ -21,18 +19,3 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-
-# Python
-__pycache__/
-*.pyc
-.env
-venv/
-
-# Node
-node_modules/
-build/
-.DS_Store
-
-# IDE files
-.vscode/
-.idea/

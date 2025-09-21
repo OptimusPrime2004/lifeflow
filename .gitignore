@@ -1,0 +1,23 @@
+# virtual environment
+.venv
+/venv
+
+# dependencies
+__pycache__
+*.pyc
+*.pyo
+
+# IDEs and OS
+.DS_Store
+.idea
+.vscode/
+
+# database and secrets
+*.sqlite3
+.env
+.env.local
+.env.production
+.env.development
+
+# temporary files
+*~
